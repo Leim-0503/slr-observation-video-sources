@@ -2,9 +2,9 @@
 
 **卫星激光测距观测视频与示例** | Source observation videos and examples for SLR imagery research
 
-本仓库展示两篇 *Sensors* 论文相关数据集的观测视频来源和示例。这里提供的是**数据来源素材**，论文使用的原始数据集及标注请参照各论文的数据可用性声明向通讯作者申请。
+本仓库提供两篇 *Sensors* 论文中数据集的观测视频来源及示例；仓库分享的是来源视频，不包含论文数据集。
 
-This repository presents source observation videos and examples related to the datasets in the two papers below. For the original datasets and annotations, please refer to the data availability statements in the respective papers.
+This repository shares the source observation videos and examples for the datasets used in our two *Sensors* papers. The paper datasets themselves are not included.
 
 ## 观测示例 / Observation Examples
 
