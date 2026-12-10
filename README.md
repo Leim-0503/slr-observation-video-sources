@@ -2,9 +2,9 @@
 
 **卫星激光测距观测视频与示例** | Source observation videos and examples for SLR imagery research
 
-本仓库提供两篇 *Sensors* 论文中数据集的观测视频来源及示例；仓库分享的是来源视频，不包含论文数据集。
+本仓库提供下列论文相关数据集的观测视频来源及示例；仓库分享的是来源视频，不包含论文数据集。
 
-This repository shares the source observation videos and examples for the datasets used in our two *Sensors* papers. The paper datasets themselves are not included.
+This repository shares source observation videos and examples for the datasets related to the papers below. The paper datasets themselves are not included.
 
 ## 观测示例 / Observation Examples
 
@@ -29,6 +29,8 @@ This repository shares the source observation videos and examples for the datase
 
 - **GMF-Net: A Gaussian-Matched Fusion Network for Weak Small Object Detection in Satellite Laser Ranging Imagery.** Wei Zhu, Weiming Gong, Yong Wang, Yi Zhang, and Jinlong Hu. *Sensors*, 2026, 26(2), 407. [Paper](https://doi.org/10.3390/s26020407)
 - **SLR-Net: Lightweight and Accurate Detection of Weak Small Objects in Satellite Laser Ranging Imagery.** Wei Zhu, Jinlong Hu, Weiming Gong, Yong Wang, and Yi Zhang. *Sensors*, 2026, 26(2), 732. [Paper](https://doi.org/10.3390/s26020732)
+
+- **SLR video weak target detection based on spatio-temporal variance fusion.** Jinlong Hu, Yi Zhang, and Tong Zou. *Astronomical Techniques and Instruments*, 2026. [Paper](https://doi.org/10.3724/ati2026010)
 
 ## 引用 / Citation
 
@@ -55,5 +57,13 @@ This repository shares the source observation videos and examples for the datase
   number  = {2},
   pages   = {732},
   doi     = {10.3390/s26020732}
+}
+
+@article{hu2026slrvideo,
+  title   = {SLR video weak target detection based on spatio-temporal variance fusion},
+  author  = {Hu, Jinlong and Zhang, Yi and Zou, Tong},
+  journal = {Astronomical Techniques and Instruments},
+  year    = {2026},
+  doi     = {10.3724/ati2026010}
 }
 ```
